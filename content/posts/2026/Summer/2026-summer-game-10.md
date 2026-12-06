@@ -105,4 +105,4 @@ The game was more even from there, with attacks going both ways. **Jamie** had a
 That's how it finished, 2-2.
 
 ## Dick of the Day
-**Charles** takes it, for falling for the oldest trick in the book. He was sent off to fetch the ball, and the corner came in the moment his toe touched the grass, with Charles still out of position.
+**Charles** takes it, for falling for the oldest trick in the book. He was sent off to fetch the ball, and the corner came in the moment his toe touched the grass, with Charles still out of position. On top of that, he's widely believed to have been able to reach Chris's through ball for the first goal, if he'd really wanted to.
