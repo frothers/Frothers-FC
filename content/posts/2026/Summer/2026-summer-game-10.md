@@ -12,7 +12,7 @@ opponent = "Intergalactic"
 season = "summer"
 result = "Draw"
 motm = ""
-dotd = ""
+dotd = "Charles Daily"
 
 frother_goals = 2
 opponent_goals = 2
@@ -103,3 +103,6 @@ Then came the gift-giving season for Intergalactic. A ball back to their keeper 
 The game was more even from there, with attacks going both ways. **Jamie** had a shot that moved in the wind and could only be tipped over, for the final corner of the game. Sadly, **Evan** slipped while taking it, and their defence had an easy clearance.
 
 That's how it finished, 2-2.
+
+## Dick of the Day
+**Charles** takes it, for falling for the oldest trick in the book. He was sent off to fetch the ball, and the corner came in the moment his toe touched the grass, with Charles still out of position.
