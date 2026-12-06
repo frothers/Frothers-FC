@@ -31,6 +31,7 @@ xi_and_subs = [
   "Evan Hanson",
   "Andy Kong",
   "Yarride Rosario",
+  "Jamie Bunting",
 ]
 
 [[scorers]]
