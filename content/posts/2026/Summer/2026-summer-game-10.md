@@ -66,7 +66,7 @@ It was a windy day at Wellington College, and kick-off was held up for a very go
 
 ## First Half
 
-Back in Div 3, the game started with a bit of heat, and there were a few challenges flying in early. One of them claimed **Farshid**, who had to be subbed off with a match-ending injury. That's another entry for the highlights reel.
+Back in Div 3, against some old frineds in Intergalactic. The game started with a bit of heat, and there were a few challenges flying in early. One of them claimed **Farshid**, who had to be subbed off with a match-ending injury. That's another entry for the highlights reel.
 
 ![](/2026-12-06/wrapped-farshid.png)
 
