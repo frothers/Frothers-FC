@@ -11,7 +11,7 @@ team = "OG Frothers"
 opponent = "Intergalactic"
 season = "summer"
 result = "Draw"
-motm = ""
+motm = "Sarthak"
 dotd = "Charles Daily"
 
 frother_goals = 2
@@ -103,6 +103,9 @@ Then came the gift-giving season for Intergalactic. A ball back to their keeper 
 The game was more even from there, with attacks going both ways. **Jamie** had a shot that moved in the wind and could only be tipped over, for the final corner of the game. Sadly, **Evan** slipped while taking it, and their defence had an easy clearance.
 
 That's how it finished, 2-2.
+
+## Man of the Match
+**Sarthak** gets it, for his energy all game and for taking that nasty studs-up challenge without milking it. He just picked himself up and carried on, and not every Frother would have done the same.
 
 ## Dick of the Day
 **Charles** takes it, for falling for the oldest trick in the book. He was sent off to fetch the ball, and the corner came in the moment his toe touched the grass, with Charles still out of position. On top of that, he's widely believed to have been able to reach Chris's through ball for the first goal, if he'd really wanted to.
