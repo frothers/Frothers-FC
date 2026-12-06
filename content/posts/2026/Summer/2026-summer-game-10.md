@@ -107,6 +107,8 @@ That's how it finished, 2-2.
 ## Man of the Match
 **Sarthak** gets it, for his energy all game and for taking that nasty studs-up challenge without milking it. He just picked himself up and carried on, and not every Frother would have done the same.
 
+![](/2026-12-06/wrapped-sarthak-motm.png)
+
 ## Dick of the Day
 **Charles** takes it, for falling for the oldest trick in the book. He was sent off to fetch the ball, and the corner came in the moment his toe touched the grass, with Charles still out of position. On top of that, he's widely believed to have been able to reach Chris's through ball for the first goal, if he'd really wanted to.
 
