@@ -62,6 +62,8 @@ It was a windy day at Wellington College, and kick-off was held up for a very go
 
 ![](/2026-12-06/wrapped-trophy.png)
 
+![](/static/2026-12-06/div-4%20winners-3.gif)
+
 ## First Half
 
 Back in Div 3, the game started with a bit of heat, and there were a few challenges flying in early. One of them claimed **Farshid**, who had to be subbed off with a match-ending injury. That's another entry for the highlights reel.
